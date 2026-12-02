@@ -60,7 +60,7 @@ Code[Lock] protects against **non-technical people** using your Mac. It **does n
 
 Each macOS account sets up its own locks. Locks on one account don't affect another.
 
-## Download
+## Install
 
 **[Download the latest version](https://github.com/miguelriotinto/codelock-app/releases/latest)** — `CodeLock-<version>.dmg` under *Assets*.
 
@@ -130,3 +130,16 @@ No, on purpose. On a shared account, anyone with an enrolled finger could unlock
 ## Support
 
 Questions, problems, or ideas? Write to **[miguel.rio.tinto@gmail.com](mailto:miguel.rio.tinto@gmail.com)**, or see the [Support page](https://miguelriotinto.github.io/codelock-app/). Release notes are in [Releases](https://github.com/miguelriotinto/codelock-app/releases).
+
+---
+
+<p align="center">
+  <sub>Part of the Code[] family:
+  <a href="https://github.com/miguelriotinto/codewhisper-app">Code[Whisper]</a> ·
+  <a href="https://github.com/miguelriotinto/CodeRelay">Code[Relay]</a> ·
+  <a href="https://github.com/miguelriotinto/homebrew-codeproxy">Code[Proxy]</a> ·
+  <a href="https://github.com/miguelriotinto/codemark-app">Code[Mark]</a> ·
+  <a href="https://github.com/miguelriotinto/codelock-app">Code[Lock]</a> ·
+  <a href="https://github.com/miguelriotinto/codegrid-app">Code[Grid]</a> ·
+  <a href="https://github.com/miguelriotinto/codedock-app">Code[Dock]</a></sub>
+</p>
